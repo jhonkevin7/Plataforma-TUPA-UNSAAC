@@ -1,0 +1,91 @@
+.sol { width:min(1080px,91%); margin:32px auto 0; }
+.sol-aviso { width:min(550px,91%); margin:50px auto; padding:clamp(22px,4vw,42px); overflow-wrap:anywhere; }
+.sol-titulo,.sol-acciones,.sol-archivo p { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+.sol-titulo { margin:15px 0 25px; }
+.sol-titulo h1 { font-size:clamp(26px,3vw,36px); letter-spacing:-.045em; font-weight:800; }
+.sol-titulo span { background:#f3e7e8; color:#74182e; padding:8px 14px; border-radius:30px; font-weight:700; font-size:13px; }
+.sol-titulo i { margin-right:4px; }
+.sol-pasos { display:flex; margin-bottom:27px; }
+.sol-pasos li { display:flex; align-items:center; font-size:14px; font-weight:700; color:#636475; gap:10px; }
+.sol-pasos li:not(:last-child) { flex:1; }
+.sol-pasos li:not(:last-child)::after { content:''; height:2px; background:#dfdfe4; flex:1; margin:0 16px 0 6px; }
+.sol-pasos span { display:grid; place-items:center; background:white; border:1px solid #d8d5d6; width:34px; height:34px; border-radius:50%; }
+.sol-pasos [aria-current] { color:#791930; }
+.sol-pasos [aria-current] span { background:#791930; color:white; border-color:#791930; box-shadow:0 0 0 4px #f4e5e9; }
+.sol-pasos [data-hecho=true] span,.sol-check { background:#e0f4ed; color:#136345; border-color:#b3dece; }
+.sol-pasos li[data-hecho=true]::after { background:#a9d3c3; }
+.sol-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(276px,31%); gap:24px; align-items:start; }
+.sol-form,.sol-ficha { border:1px solid #e6e4e3; border-radius:20px; background:white; box-shadow:0 6px 25px #3e182605; min-width:0; overflow-wrap:anywhere; }
+.sol-form { padding:clamp(20px,3vw,36px); }
+.sol-indice { font-weight:800; font-size:11px; color:#791930; text-transform:uppercase; letter-spacing:.12em; }
+.sol-form h2 { font-size:clamp(21px,2.1vw,25px); font-weight:800; letter-spacing:-.035em; margin:5px 0 8px; outline:none; }
+.sol-ayuda { color:#5b6170; font-size:14px; line-height:1.65; margin-bottom:23px; }
+.sol-campos { display:grid; gap:20px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.sol-form label { font-weight:700; font-size:14px; }
+.sol-form input { accent-color:#74182e; }
+.sol-form .form-input { margin-top:8px; font-weight:500; border-color:#dadbe1; border-radius:10px; }
+.sol-form .form-input::placeholder { color:#797988; font-size:14px; }
+.sol-form .form-input:focus { border-color:#76192c; }
+.sol-acciones { margin-top:26px; border-top:1px solid #eeeae9; padding-top:22px; }
+.sol-acciones button { border-radius:11px; }
+.sol-ficha { overflow:hidden; font-size:14px; }
+.sol-ficha > div { padding:23px; color:white; background:linear-gradient(120deg,#771c30,#540e24); }
+.sol-ficha > div p { color:#ffdc9f; font-weight:700; font-size:12px; letter-spacing:.08em; }
+.sol-ficha i { margin-right:6px; }
+.sol-ficha h2 { margin-top:10px; font-size:19px; font-weight:800; line-height:1.4; }
+.sol-ficha dl { padding:21px 23px; }
+.sol-ficha dt { font-size:12px; color:#656575; margin-bottom:3px; }
+.sol-ficha dd { font-weight:700; }
+.sol-ficha dd+dt { margin-top:16px; }
+.sol-ficha details { padding:16px 23px; border-top:1px solid #eeeae9; }
+.sol-ficha summary { cursor:pointer; color:#74182e; font-weight:700; }
+.sol-ficha ol { padding-left:18px; list-style:decimal; font-size:13px; line-height:1.7; margin-top:9px; }
+.sol-conteo { padding:13px 23px; background:#faf7f5; font-size:12px; color:#5e4950; }
+.sol-opciones { display:grid; gap:10px; max-height:365px; overflow-y:auto; padding-right:5px; }
+.sol-opciones label,.sol-archivo { display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:12px; padding:16px; border-radius:12px; border:1px solid #e1dfe1; cursor:pointer; }
+.sol-opciones label[data-elegido=true] { border-color:#8e2b40; background:#fdf5f5; }
+.sol-opciones input,.sol-declaracion input { width:17px; height:17px; flex:none; }
+.sol-opciones small,.sol-archivo small { display:block; color:#626475; font-weight:500; font-size:12px; margin-top:4px; }
+.sol-opciones strong { color:#74182e; white-space:nowrap; }
+.sol-archivo { grid-template-columns:minmax(0,1fr) auto; font-size:14px; cursor:default; margin-bottom:12px; }
+.sol-archivo label { background:#f9efef; padding:10px 13px; color:#75182b; cursor:pointer; border-radius:9px; font-size:13px; }
+.sol-archivo label:focus-within { outline:2px solid #9a6228; }
+.sol-archivo[data-listo=true] { border-color:#bcddcd; }
+.sol-archivo p { grid-column:1/-1; border-top:1px solid #e2efe9; color:#126649; padding-top:10px; font-size:13px; }
+.sol-archivo button,.sol-revision button { font-weight:700; color:#75182b; text-decoration:underline; }
+.sol-extra { display:block; margin-top:20px; }
+.sol-revision { display:grid; grid-template-columns:1fr auto; border-top:1px solid #e8e5e2; padding:16px 0; gap:9px; font-size:14px; }
+.sol-revision h3 { font-weight:800; }
+.sol-revision div { grid-column:1/-1; color:#545765; line-height:1.8; }
+.sol-declaracion { display:flex; align-items:flex-start; gap:12px; padding:17px; background:#faf5ee; border-radius:11px; line-height:1.65; cursor:pointer; }
+.sol-form .sol-declaracion { font-weight:500; }
+.sol-declaracion input { margin-top:3px; }
+.sol-error { padding:13px; font-size:14px; background:#fff0ee; color:#9e201b; border-radius:10px; margin-top:16px; scroll-margin-top:100px; }
+.sol-check { display:grid; place-items:center; width:58px; height:58px; margin:0 auto 18px; font-size:27px; font-weight:800; border-radius:50%; }
+@media(max-width:850px) {
+  .sol-layout { grid-template-columns:minmax(0,1fr); gap:16px; }
+  .sol-ficha { grid-row:1; }
+  .sol-ficha > div { padding:14px 18px; }
+  .sol-ficha h2 { font-size:16px; margin-top:4px; }
+  .sol-ficha dl { display:grid; grid-template-columns:1fr auto; padding:12px 18px; gap:6px; font-size:13px; }
+  .sol-ficha dd+dt { margin:0; }
+  .sol-ficha dd { text-align:right; max-width:44vw; }
+  .sol-ficha details,.sol-conteo { padding:9px 18px; font-size:12px; }
+  .sol-pasos { display:grid; grid-template-columns:repeat(4,1fr); }
+  .sol-pasos li { flex-direction:column; gap:6px; font-size:11px; text-align:center; position:relative; }
+  .sol-pasos li:not(:last-child)::after { position:absolute; left:calc(50% + 22px); top:16px; width:calc(100% - 44px); margin:0; }
+}
+@media(max-width:580px) {
+  .sol { margin-top:20px; }
+  .sol-campos { grid-template-columns:1fr; gap:15px; }
+  .sol-titulo { margin:9px 0 18px; }
+  .sol-titulo span { font-size:11px; padding:6px 9px; }
+  .sol-pasos { margin-bottom:16px; }
+  .sol-pasos li { font-size:10px; }
+  .sol-opciones label { grid-template-columns:auto 1fr; }
+  .sol-opciones strong { grid-column:2; }
+  .sol-archivo { grid-template-columns:1fr; padding:13px; }
+  .sol-archivo label { justify-self:start; }
+  .sol-acciones button { padding:12px 14px; font-size:13px; }
+  .sol-form .form-input { font-size:16px; }
+}
